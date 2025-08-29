@@ -1,0 +1,81 @@
+.calculator-button {
+  height: 70px;
+  border: none;
+  border-radius: 50%;
+  font-size: 32px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 70px;
+  user-select: none;
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.calculator-button:active {
+  transform: scale(0.95);
+}
+
+/* Number keys */
+.number-key {
+  background: #333;
+  color: #fff;
+}
+
+.number-key:hover {
+  background: #404040;
+}
+
+/* Function keys (AC, ±, %) */
+.function-key {
+  background: #a6a6a6;
+  color: #000;
+  font-weight: 500;
+}
+
+.function-key:hover {
+  background: #bfbfbf;
+}
+
+/* Operator keys (+, -, ×, ÷, =) */
+.operator-key {
+  background: #ff9500;
+  color: #fff;
+  font-weight: 500;
+}
+
+.operator-key:hover {
+  background: #ffad33;
+}
+
+/* Zero key (wider) */
+.zero-key {
+  border-radius: 35px;
+  justify-content: flex-start;
+  padding-left: 25px;
+}
+
+/* Equals key */
+.equals-key {
+  background: #ff9500;
+}
+
+.equals-key:hover {
+  background: #ffad33;
+}
+
+@media (max-width: 480px) {
+  .calculator-button {
+    height: 60px;
+    min-width: 60px;
+    font-size: 28px;
+  }
+  
+  .zero-key {
+    border-radius: 30px;
+    padding-left: 20px;
+  }
+}

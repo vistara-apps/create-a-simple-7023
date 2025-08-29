@@ -1,0 +1,27 @@
+.calculator {
+  background: #1c1c1c;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  max-width: 350px;
+  margin: 0 auto;
+}
+
+.calculator-keypad {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.input-row {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.input-row:last-child {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 12px;
+}

@@ -1,0 +1,29 @@
+.display {
+  background: #000;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: right;
+  margin-bottom: 10px;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.display-value {
+  color: #fff;
+  font-size: 48px;
+  font-weight: 300;
+  font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+@media (max-width: 480px) {
+  .display-value {
+    font-size: 40px;
+  }
+}
